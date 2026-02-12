@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+</head>
+<body>
+    <h1>Inscripción a curso</h1>
+    <hr>
+    <h2>Datos generales</h2>
+    <form action="">
+        Nombre(s): <input type="text">
+        <br>
+        Apellidos: <input type="text">
+        <br>
+        Correo: <input type="text">
+        <br>
+        Edad: <input type="number">
+        <br>
+        Contraseña: <input type="password">
+        <hr>
+        <h3>Género</h3>
+        <br>
+        Maculino <input type="radio" name="Genero">
+        Femenino <input type="radio" name= "Genero">
+        <hr>
+        <h3>Cursos</h3>
+        <!--Revisar si hay una opción por defecto-->
+        <select name="curso" id="">
+            <option value="pe">Programación estructurada</option>
+            <option value="md">Matemáticas discretas</option>
+            <option value="pwe" >Programación de web estática </option>
+            <option value="hc">Historia de la computación</option>
+        </select>
+
+        <hr>
+        <h3>Cursos aprovados</h3>
+        Taller de literacidad<input type="checkbox" name="curso_aprob">
+        <br>
+        Taller de Matemáticas <input type="checkbox" name="curso_aprob">
+        <br>
+        Introducción al pensamiento matemático <input type="checkbox" name="curso_aprob">
+        
+        <hr>
+        <h3>Comentarios</h3>
+        <textarea name="Comentarios" 
+        id="Comentarios" cols="50" rows="6"></textarea>
+        <br>
+        <input type="button" value="Enviar">
+    </form>
+</body>
+</html>
+https://github.com/login/oauth/authorize?client_id=01ab8ac9400c4e429b23&code_challenge=w679i5y5XiWRS1nWeX4EjRj-1gdG0V9GKaE4IZY0QK8&code_challenge_method=S256&redirect_uri=https%3A%2F%2Fvscode.dev%2Fredirect&scope=read%3Auser+repo+user%3Aemail+workflow&skip_account_picker=true&state=vscode%253A%252F%252Fvscode.github-authentication%252Fdid-authenticate%253Fnonce%253D43ebd16348b7775e%2526windowId%253D1d
